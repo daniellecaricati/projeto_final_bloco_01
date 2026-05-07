@@ -8,6 +8,6 @@ public interface EcommerceRepository {
 	public void listarProduto();
 	public void consultarProduto(int numero);
 	public void atualizarProduto(Produto produto);
-	public void deletarProduto(Produto produto);
+	public void excluirProduto(Produto produto);
 	
 }
