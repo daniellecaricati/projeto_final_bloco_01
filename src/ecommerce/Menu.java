@@ -1,12 +1,18 @@
 package ecommerce;
 
 import java.util.Scanner;
+import ecommerce.model.Produto;
+import ecommerce.model.Suplemento;
 
 public class Menu {
-
+	private static final Scanner leia = new Scanner(System.in);
 	public static void main(String[] args) {
-		Scanner leia = new Scanner(System.in);
-
+	
+		Suplemento s1 = new Suplemento(2,"Whey Protein", "NaturalLife", "Proteína", 100, 7 ,"Morango");
+		s1.visualizar();
+		s1.adicionarSabor("Morango");
+		s1.visualizar();
+	
 		int opcao;
 
 		while (true) {
@@ -67,7 +73,7 @@ public class Menu {
 		System.out.println("Projeto Desenvolvido por: ");
 		System.out.println("Danielle Caricati - daniellecaricati1@gmail.com");
 		System.out.println("github.com/daniellecaricati");
-		System.out.println("*********************************************************");
+		System.out.println("************************************************************");
 
 	}
 
